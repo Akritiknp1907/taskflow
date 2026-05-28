@@ -2,7 +2,7 @@
 
 TaskFlow is a full-stack team task management application designed to help teams collaborate efficiently. Users can create projects, invite members, assign tasks, track progress, and communicate through task comments.
 
-🚀 **Live on Railway:** [taskflow-production-780c.up.railway.app](https://taskflow-production-780c.up.railway.app)
+ **Live on Railway:** [taskflow-production-780c.up.railway.app](https://taskflow-production-780c.up.railway.app)
 
 ---
 
